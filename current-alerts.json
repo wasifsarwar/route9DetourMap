@@ -1,14 +1,204 @@
 {
   "routeId": "9",
-  "alerts": [],
-  "fetchedAt": "2026-11-29T10:23:49.291Z",
+  "alerts": [
+    {
+      "id": "D20097",
+      "title": "PECO",
+      "directionIds": [
+        "1"
+      ],
+      "startsAt": "2026-11-29T11:30:53.000Z",
+      "endsAt": "2026-11-29T23:00:00.000Z",
+      "schedule": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "startTime": "00:00",
+        "endTime": "24:00"
+      },
+      "rawText": "until 6pm\nNB via Ridge Ave\nR - Shawmont Ave\nL - Wises Mill Rd\nL - Henry Ave\nReg Rt",
+      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
+      "timingIssues": [],
+      "sourceIssues": [],
+      "geometryIssues": [
+        "The published detour forms a closed loop; its geometry needs review.",
+        "The published skipped route segment has identical endpoints.",
+        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
+      ],
+      "geometry": [
+        [
+          [
+            40.0527,
+            -75.2362
+          ],
+          [
+            40.0521,
+            -75.2343
+          ],
+          [
+            40.0524,
+            -75.2339
+          ],
+          [
+            40.0538,
+            -75.2311
+          ],
+          [
+            40.0524,
+            -75.2339
+          ],
+          [
+            40.0522,
+            -75.2342
+          ],
+          [
+            40.0521,
+            -75.2343
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
+      "unservedGeometry": [
+        [
+          [
+            40.0527,
+            -75.2362
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
+      "skippedStopIds": [],
+      "stopCoverage": "unknown"
+    },
+    {
+      "id": "D20098",
+      "title": "PECO",
+      "directionIds": [
+        "0"
+      ],
+      "startsAt": "2026-11-29T11:33:54.000Z",
+      "endsAt": "2026-11-29T23:00:00.000Z",
+      "schedule": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "startTime": "00:00",
+        "endTime": "24:00"
+      },
+      "rawText": "until 6pm\nSB via Ridge Ave\nL - Summit Ave\nR - Henry Ave\nR - Wises Mill Rd\nR - Shawmont Ave\nL - Ridge Ave\nReg Rt",
+      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
+      "timingIssues": [],
+      "sourceIssues": [],
+      "geometryIssues": [],
+      "geometry": [
+        [
+          [
+            40.0566,
+            -75.236
+          ],
+          [
+            40.0567,
+            -75.236
+          ],
+          [
+            40.0568,
+            -75.2359
+          ],
+          [
+            40.0579,
+            -75.2336
+          ],
+          [
+            40.0573,
+            -75.2331
+          ],
+          [
+            40.0547,
+            -75.2321
+          ],
+          [
+            40.0542,
+            -75.2317
+          ],
+          [
+            40.0538,
+            -75.2311
+          ],
+          [
+            40.0521,
+            -75.2343
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
+      "unservedGeometry": [
+        [
+          [
+            40.0566,
+            -75.236
+          ],
+          [
+            40.0559,
+            -75.2359
+          ],
+          [
+            40.0551,
+            -75.2359
+          ],
+          [
+            40.0545,
+            -75.236
+          ],
+          [
+            40.0539,
+            -75.2361
+          ],
+          [
+            40.0532,
+            -75.2362
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
+      "skippedStopIds": [
+        "16168",
+        "16169"
+      ],
+      "stopCoverage": "explicit-list"
+    }
+  ],
+  "fetchedAt": "2026-11-29T18:47:35.125Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-11-29T10:23:49.291Z",
+      "fetchedAt": "2026-11-29T18:47:35.125Z",
       "ok": true
     },
     {
@@ -21,18 +211,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-11-29T10:23:49.531Z",
+      "fetchedAt": "2026-11-29T18:47:35.141Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-11-29T10:23:49.309Z",
+      "fetchedAt": "2026-11-29T18:47:35.146Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-11-29T10:24:19.838Z"
+  "collectedAt": "2026-11-29T18:48:05.500Z"
 }
