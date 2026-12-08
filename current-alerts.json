@@ -1,14 +1,14 @@
 {
   "routeId": "9",
   "alerts": [],
-  "fetchedAt": "2026-12-08T08:18:35.151Z",
+  "fetchedAt": "2026-12-08T20:35:26.531Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-08T08:18:35.151Z",
+      "fetchedAt": "2026-12-08T20:35:26.531Z",
       "ok": true
     },
     {
@@ -21,18 +21,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-08T08:18:35.155Z",
+      "fetchedAt": "2026-12-08T20:35:26.586Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-08T08:18:35.165Z",
+      "fetchedAt": "2026-12-08T20:35:26.604Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-08T08:19:05.761Z"
+  "collectedAt": "2026-12-08T20:35:57.039Z"
 }
