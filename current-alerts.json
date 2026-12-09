@@ -1,159 +1,14 @@
 {
   "routeId": "9",
-  "alerts": [
-    {
-      "id": "D20514",
-      "title": "Construction",
-      "directionIds": [
-        "1"
-      ],
-      "startsAt": "2026-12-09T04:38:51.000Z",
-      "endsAt": "2026-12-09T10:30:00.000Z",
-      "schedule": null,
-      "rawText": "Until 530 am on 12/09/26\nNB via Walnut\nR - 20th\nL  - Jfk\nR - Schuylkill\nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "SEPTA did not supply interpretable daily operating hours."
-      ],
-      "sourceIssues": [
-        "SEPTA reports an incomplete alert interpretation."
-      ],
-      "geometryIssues": [
-        "A current detour map is unavailable."
-      ],
-      "geometry": [],
-      "unservedGeometry": [],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    },
-    {
-      "id": "D20511",
-      "title": "PECO",
-      "directionIds": [
-        "1"
-      ],
-      "startsAt": "2026-12-08T23:53:11.000Z",
-      "endsAt": "2026-12-09T08:00:00.000Z",
-      "schedule": {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "startTime": "00:00",
-        "endTime": "24:00"
-      },
-      "rawText": "until 3:00 am on 12-9-26\nNB via Walnut\nL - Broad\nR - Spruce\nR - 22nd\nL - Walnut\nReg rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [],
-      "sourceIssues": [],
-      "geometryIssues": [
-        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
-      ],
-      "geometry": [
-        [
-          [
-            39.9493,
-            -75.1637
-          ],
-          [
-            39.9493,
-            -75.1642
-          ],
-          [
-            39.9495,
-            -75.1642
-          ],
-          [
-            39.9509,
-            -75.1639
-          ],
-          [
-            39.9507,
-            -75.1628
-          ],
-          [
-            39.9492,
-            -75.1631
-          ],
-          [
-            39.9494,
-            -75.1643
-          ],
-          [
-            39.9471,
-            -75.1648
-          ],
-          [
-            39.947,
-            -75.1649
-          ],
-          [
-            39.947,
-            -75.165
-          ],
-          [
-            39.9486,
-            -75.1778
-          ],
-          [
-            39.9486,
-            -75.1778
-          ],
-          [
-            39.9509,
-            -75.1773
-          ],
-          [
-            39.9524,
-            -75.177
-          ],
-          [
-            39.9525,
-            -75.177
-          ],
-          [
-            39.9525,
-            -75.1769
-          ],
-          [
-            39.9511,
-            -75.1656
-          ],
-          [
-            39.9496,
-            -75.1659
-          ]
-        ]
-      ],
-      "unservedGeometry": [
-        [
-          [
-            39.9493,
-            -75.1637
-          ],
-          [
-            39.9496,
-            -75.1659
-          ]
-        ]
-      ],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    }
-  ],
-  "fetchedAt": "2026-12-09T05:00:27.906Z",
+  "alerts": [],
+  "fetchedAt": "2026-12-09T18:47:30.480Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-09T05:00:27.906Z",
+      "fetchedAt": "2026-12-09T18:47:30.480Z",
       "ok": true
     },
     {
@@ -166,18 +21,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-09T05:00:28.207Z",
+      "fetchedAt": "2026-12-09T18:47:30.513Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-09T05:00:27.907Z",
+      "fetchedAt": "2026-12-09T18:47:30.497Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-09T05:00:58.337Z"
+  "collectedAt": "2026-12-09T18:48:01.015Z"
 }
