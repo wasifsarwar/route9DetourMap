@@ -46,7 +46,7 @@ jobs:
           VITE_REALTIME_URL: ${{ vars.VITE_REALTIME_URL }}
       - name: Configure GitHub Pages
         if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Upload static site
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
