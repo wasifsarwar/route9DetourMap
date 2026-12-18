@@ -2,31 +2,6 @@
   "routeId": "9",
   "alerts": [
     {
-      "id": "D20862",
-      "title": "CONSTRUCTION",
-      "directionIds": [
-        "1"
-      ],
-      "startsAt": "2026-12-18T03:07:05.000Z",
-      "endsAt": "2026-12-18T17:00:00.000Z",
-      "schedule": null,
-      "rawText": "Until 12pm on 12-18-2026\nNB Via Walnut\nR - 20th\nL  - JFK\nR  - Schuylkill\nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "SEPTA did not supply interpretable daily operating hours."
-      ],
-      "sourceIssues": [
-        "SEPTA reports an incomplete alert interpretation."
-      ],
-      "geometryIssues": [
-        "A current detour map is unavailable."
-      ],
-      "geometry": [],
-      "unservedGeometry": [],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    },
-    {
       "id": "D20836",
       "title": "Infrasource",
       "directionIds": [
@@ -336,14 +311,14 @@
       "stopCoverage": "explicit-list"
     }
   ],
-  "fetchedAt": "2026-12-18T13:01:31.850Z",
+  "fetchedAt": "2026-12-18T18:03:03.248Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-18T13:01:31.850Z",
+      "fetchedAt": "2026-12-18T18:03:03.248Z",
       "ok": true
     },
     {
@@ -356,18 +331,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-18T13:01:31.864Z",
+      "fetchedAt": "2026-12-18T18:03:03.918Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-18T13:01:31.862Z",
+      "fetchedAt": "2026-12-18T18:03:03.279Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-18T13:02:02.414Z"
+  "collectedAt": "2026-12-18T18:03:33.530Z"
 }
