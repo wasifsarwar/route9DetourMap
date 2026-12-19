@@ -2,89 +2,6 @@
   "routeId": "9",
   "alerts": [
     {
-      "id": "D20927",
-      "title": "PGW",
-      "directionIds": [
-        "0"
-      ],
-      "startsAt": "2026-12-19T14:24:55.000Z",
-      "endsAt": "2026-12-19T21:00:00.000Z",
-      "schedule": {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "startTime": "00:00",
-        "endTime": "24:00"
-      },
-      "rawText": "Until 4pm on Sat 12/19/26\nSB via Chestnut St \nL  - 22nd St \nR - Market St \nR - 19th St \nL  - Chestnut St \nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [],
-      "sourceIssues": [],
-      "geometryIssues": [
-        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
-      ],
-      "geometry": [
-        [
-          [
-            39.9525,
-            -75.177
-          ],
-          [
-            39.954,
-            -75.1767
-          ],
-          [
-            39.954,
-            -75.1765
-          ],
-          [
-            39.9534,
-            -75.1716
-          ],
-          [
-            39.9518,
-            -75.1719
-          ],
-          [
-            39.9511,
-            -75.1721
-          ],
-          [
-            39.9517,
-            -75.1772
-          ],
-          [
-            39.9525,
-            -75.177
-          ],
-          [
-            39.9523,
-            -75.1754
-          ]
-        ]
-      ],
-      "unservedGeometry": [
-        [
-          [
-            39.9525,
-            -75.177
-          ],
-          [
-            39.9523,
-            -75.1754
-          ]
-        ]
-      ],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    },
-    {
       "id": "D20851",
       "title": "Construction",
       "directionIds": [
@@ -400,14 +317,14 @@
       "stopCoverage": "explicit-list"
     }
   ],
-  "fetchedAt": "2026-12-19T19:40:24.895Z",
+  "fetchedAt": "2026-12-19T22:32:32.248Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-19T19:40:24.924Z",
+      "fetchedAt": "2026-12-19T22:32:32.248Z",
       "ok": true
     },
     {
@@ -420,18 +337,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-19T19:40:24.895Z",
+      "fetchedAt": "2026-12-19T22:32:32.346Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-19T19:40:24.938Z",
+      "fetchedAt": "2026-12-19T22:32:32.627Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-19T19:40:55.482Z"
+  "collectedAt": "2026-12-19T22:33:02.777Z"
 }
