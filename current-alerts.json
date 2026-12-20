@@ -28,11 +28,88 @@
       ],
       "sourceIssues": [],
       "geometryIssues": [
-        "A current detour map is unavailable.",
         "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
       ],
-      "geometry": [],
-      "unservedGeometry": [],
+      "geometry": [
+        [
+          [
+            40.0598,
+            -75.2382
+          ],
+          [
+            40.0611,
+            -75.2362
+          ],
+          [
+            40.0573,
+            -75.2331
+          ],
+          [
+            40.0549,
+            -75.2322
+          ],
+          [
+            40.0542,
+            -75.2317
+          ],
+          [
+            40.0538,
+            -75.2313
+          ],
+          [
+            40.0535,
+            -75.2306
+          ],
+          [
+            40.053,
+            -75.2282
+          ],
+          [
+            40.0526,
+            -75.2271
+          ],
+          [
+            40.051,
+            -75.2307
+          ],
+          [
+            40.051,
+            -75.2308
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
+      "unservedGeometry": [
+        [
+          [
+            40.0598,
+            -75.2382
+          ],
+          [
+            40.057,
+            -75.2361
+          ],
+          [
+            40.056,
+            -75.2359
+          ],
+          [
+            40.0551,
+            -75.2359
+          ],
+          [
+            40.0539,
+            -75.2361
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
       "skippedStopIds": [
         "122",
         "16168",
@@ -67,25 +144,74 @@
       ],
       "sourceIssues": [],
       "geometryIssues": [
-        "A current detour map is unavailable.",
         "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
       ],
-      "geometry": [],
-      "unservedGeometry": [],
+      "geometry": [
+        [
+          [
+            40.0488,
+            -75.2354
+          ],
+          [
+            40.0526,
+            -75.2271
+          ],
+          [
+            40.051,
+            -75.2307
+          ],
+          [
+            40.051,
+            -75.2308
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
+      "unservedGeometry": [
+        [
+          [
+            40.0488,
+            -75.2354
+          ],
+          [
+            40.0491,
+            -75.2356
+          ],
+          [
+            40.0503,
+            -75.236
+          ],
+          [
+            40.0512,
+            -75.2363
+          ],
+          [
+            40.0515,
+            -75.2363
+          ],
+          [
+            40.0527,
+            -75.2362
+          ]
+        ]
+      ],
       "skippedStopIds": [
         "16079"
       ],
       "stopCoverage": "explicit-list"
     }
   ],
-  "fetchedAt": "2026-12-20T01:23:27.803Z",
+  "fetchedAt": "2026-12-20T06:44:52.912Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-20T01:23:27.803Z",
+      "fetchedAt": "2026-12-20T06:44:52.912Z",
       "ok": true
     },
     {
@@ -98,21 +224,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-20T01:23:32.292Z",
-      "ok": false,
-      "error": "SEPTA returned invalid KML."
+      "fetchedAt": "2026-12-20T06:44:53.177Z",
+      "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-20T01:23:32.099Z",
-      "ok": false,
-      "error": "SEPTA returned invalid KML."
+      "fetchedAt": "2026-12-20T06:44:53.436Z",
+      "ok": true
     }
   ],
   "warnings": [
-    "Not all Route 9 alert sources could be checked. Stop status may be incomplete.",
-    "Some current detour maps could not be loaded; alert text is still evaluated."
+    "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-20T01:23:58.313Z"
+  "collectedAt": "2026-12-20T06:45:23.451Z"
 }
