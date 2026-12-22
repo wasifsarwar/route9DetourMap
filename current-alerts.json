@@ -107,194 +107,16 @@
       ],
       "skippedStopIds": [],
       "stopCoverage": "unknown"
-    },
-    {
-      "id": "D21015",
-      "title": "Road Construction",
-      "directionIds": [
-        "1"
-      ],
-      "startsAt": "2026-12-22T01:18:17.000Z",
-      "endsAt": "2026-12-22T10:30:00.000Z",
-      "schedule": {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "startTime": "00:00",
-        "endTime": "24:00"
-      },
-      "rawText": "Until 5:00am on 12/22/2026\nNB via Walnut St.\nR-20th St.\nL-JFK Blvd\nR-Schuylkill\n  Reg Rte",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "The written end time disagrees with the structured end time."
-      ],
-      "sourceIssues": [],
-      "geometryIssues": [
-        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
-      ],
-      "geometry": [
-        [
-          [
-            39.9505,
-            -75.1736
-          ],
-          [
-            39.9505,
-            -75.1738
-          ],
-          [
-            39.9529,
-            -75.1733
-          ],
-          [
-            39.9546,
-            -75.173
-          ],
-          [
-            39.9556,
-            -75.1805
-          ],
-          [
-            39.9557,
-            -75.1807
-          ],
-          [
-            39.956,
-            -75.1806
-          ],
-          [
-            39.956,
-            -75.1807
-          ],
-          [
-            39.9561,
-            -75.1809
-          ],
-          [
-            39.956,
-            -75.1811
-          ],
-          [
-            39.955,
-            -75.1813
-          ],
-          [
-            39.9548,
-            -75.1813
-          ],
-          [
-            39.9548,
-            -75.1811
-          ],
-          [
-            39.9551,
-            -75.1809
-          ],
-          [
-            39.9563,
-            -75.1805
-          ],
-          [
-            39.9567,
-            -75.1805
-          ],
-          [
-            39.9568,
-            -75.1808
-          ],
-          [
-            39.9571,
-            -75.1827
-          ],
-          [
-            39.9569,
-            -75.1828
-          ],
-          [
-            39.9548,
-            -75.1833
-          ],
-          [
-            39.9549,
-            -75.1834
-          ],
-          [
-            39.9533,
-            -75.1837
-          ],
-          [
-            39.9531,
-            -75.1818
-          ]
-        ]
-      ],
-      "unservedGeometry": [
-        [
-          [
-            39.9505,
-            -75.1736
-          ],
-          [
-            39.9508,
-            -75.1755
-          ],
-          [
-            39.951,
-            -75.1772
-          ],
-          [
-            39.9511,
-            -75.1783
-          ],
-          [
-            39.9513,
-            -75.1796
-          ],
-          [
-            39.9517,
-            -75.1826
-          ],
-          [
-            39.9518,
-            -75.1826
-          ],
-          [
-            39.9519,
-            -75.1826
-          ],
-          [
-            39.9528,
-            -75.182
-          ],
-          [
-            39.9531,
-            -75.1818
-          ]
-        ]
-      ],
-      "skippedStopIds": [
-        "131",
-        "14088",
-        "14089",
-        "19542"
-      ],
-      "stopCoverage": "explicit-list"
     }
   ],
-  "fetchedAt": "2026-12-22T08:19:35.154Z",
+  "fetchedAt": "2026-12-22T21:17:17.452Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-22T08:19:35.154Z",
+      "fetchedAt": "2026-12-22T21:17:17.452Z",
       "ok": true
     },
     {
@@ -307,18 +129,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-22T08:19:36.491Z",
+      "fetchedAt": "2026-12-22T21:17:17.482Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-22T08:19:35.231Z",
+      "fetchedAt": "2026-12-22T21:17:17.495Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-22T08:20:05.674Z"
+  "collectedAt": "2026-12-22T21:17:47.975Z"
 }
