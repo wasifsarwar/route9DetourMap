@@ -1,40 +1,14 @@
 {
   "routeId": "9",
-  "alerts": [
-    {
-      "id": "D21145",
-      "title": "Construction",
-      "directionIds": [
-        "0"
-      ],
-      "startsAt": "2026-12-27T01:43:34.000Z",
-      "endsAt": "2026-12-27T08:00:00.000Z",
-      "schedule": null,
-      "rawText": "Until 3am\nSB Via Chestnut st\nL  -22nd st\nR -Market\nR -19th\nL  -Chestnut \nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "SEPTA did not supply interpretable daily operating hours."
-      ],
-      "sourceIssues": [
-        "SEPTA reports an incomplete alert interpretation."
-      ],
-      "geometryIssues": [
-        "A current detour map is unavailable."
-      ],
-      "geometry": [],
-      "unservedGeometry": [],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    }
-  ],
-  "fetchedAt": "2026-12-27T02:55:27.763Z",
+  "alerts": [],
+  "fetchedAt": "2026-12-27T09:47:00.332Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-27T02:55:27.763Z",
+      "fetchedAt": "2026-12-27T09:47:00.332Z",
       "ok": true
     },
     {
@@ -47,18 +21,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-27T02:55:28.079Z",
+      "fetchedAt": "2026-12-27T09:47:00.353Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-27T02:55:27.873Z",
+      "fetchedAt": "2026-12-27T09:47:00.758Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-27T02:55:58.310Z"
+  "collectedAt": "2026-12-27T09:47:30.841Z"
 }
