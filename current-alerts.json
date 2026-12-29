@@ -1,14 +1,64 @@
 {
   "routeId": "9",
-  "alerts": [],
-  "fetchedAt": "2026-12-28T18:09:36.357Z",
+  "alerts": [
+    {
+      "id": "D21202",
+      "title": "PECO Utility Work",
+      "directionIds": [
+        "1"
+      ],
+      "startsAt": "2026-12-28T23:39:05.000Z",
+      "endsAt": "2026-12-31T08:30:00.000Z",
+      "schedule": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "startTime": "19:00",
+        "endTime": "03:00"
+      },
+      "rawText": "7:00pm to 3:00am until 12/31\nNB via Walnut St\nL-Broad St.\nR-Spruce St.\nR-18th St.\nL-Walnut St.\n  Reg Rte",
+      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
+      "timingIssues": [],
+      "sourceIssues": [
+        "SEPTA reports an incomplete alert interpretation."
+      ],
+      "geometryIssues": [
+        "A current detour map is unavailable.",
+        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
+      ],
+      "geometry": [],
+      "unservedGeometry": [],
+      "skippedStopIds": [
+        "131",
+        "14079",
+        "14080",
+        "14081",
+        "14084",
+        "14085",
+        "14086",
+        "14088",
+        "14089",
+        "19542",
+        "20407",
+        "30576"
+      ],
+      "stopCoverage": "explicit-list"
+    }
+  ],
+  "fetchedAt": "2026-12-29T01:50:02.920Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-28T18:09:36.357Z",
+      "fetchedAt": "2026-12-29T01:50:02.920Z",
       "ok": true
     },
     {
@@ -21,18 +71,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-28T18:09:36.443Z",
+      "fetchedAt": "2026-12-29T01:50:02.940Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-28T18:09:36.436Z",
+      "fetchedAt": "2026-12-29T01:50:02.925Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-28T18:10:06.744Z"
+  "collectedAt": "2026-12-29T01:50:33.462Z"
 }
