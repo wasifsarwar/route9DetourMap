@@ -15,10 +15,10 @@
           3,
           4
         ],
-        "startTime": "09:00",
+        "startTime": "07:00",
         "endTime": "15:00"
       },
-      "rawText": "Tues - Thurs 9am - 3pm \nuntil 12/31/26\nNB via Ridge Ave \nR - Roxborough Ave\nL  - Henry Ave \nL  - Leverington Ave \nR - Ridge Ave\nReg Rt",
+      "rawText": "Tues - Thurs 7am - 3pm \nuntil 12/31/26\nNB via Ridge Ave \nR - Roxborough Ave\nL  - Henry Ave \nL  - Leverington Ave \nR - Ridge Ave\nReg Rt",
       "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
       "timingIssues": [
         "One of SEPTA’s daily operating windows could not be interpreted.",
@@ -118,10 +118,10 @@
           3,
           4
         ],
-        "startTime": "09:00",
+        "startTime": "07:00",
         "endTime": "15:00"
       },
-      "rawText": "Tues - Thurs 9am - 3pm \nuntil 12/31/26\nSB via Ridge Ave \nL  - Leverington Ave \nR - Henry Ave\nR - Roxborough Ave\nL  - Ridge Ave\nReg Rt",
+      "rawText": "Tues - Thurs 7am - 3pm \nuntil 12/31/26\nSB via Ridge Ave \nL  - Leverington Ave \nR - Henry Ave\nR - Roxborough Ave\nL  - Ridge Ave\nReg Rt",
       "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
       "timingIssues": [
         "One of SEPTA’s daily operating windows could not be interpreted.",
@@ -254,14 +254,14 @@
       "stopCoverage": "explicit-list"
     }
   ],
-  "fetchedAt": "2026-12-30T10:21:01.023Z",
+  "fetchedAt": "2026-12-30T17:49:46.886Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-30T10:21:01.023Z",
+      "fetchedAt": "2026-12-30T17:49:46.886Z",
       "ok": true
     },
     {
@@ -274,18 +274,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-30T10:21:01.253Z",
+      "fetchedAt": "2026-12-30T17:49:46.906Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-30T10:21:01.023Z",
+      "fetchedAt": "2026-12-30T17:49:46.919Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-30T10:21:31.516Z"
+  "collectedAt": "2026-12-30T17:50:17.484Z"
 }
