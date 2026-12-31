@@ -105,6 +105,31 @@
       "stopCoverage": "explicit-list"
     },
     {
+      "id": "D21325",
+      "title": "Police activity",
+      "directionIds": [
+        "1"
+      ],
+      "startsAt": "2026-12-31T02:32:19.000Z",
+      "endsAt": "2026-12-31T04:00:00.000Z",
+      "schedule": null,
+      "rawText": "Until 11pm on 12/30/26\nNB via Walnut\nL  - W. Rittenhouse square\nR - 19th\nR - Lombard\nR - 22nd\nL  - Walnut\nReg Rte",
+      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
+      "timingIssues": [
+        "SEPTA did not supply interpretable daily operating hours."
+      ],
+      "sourceIssues": [
+        "SEPTA reports an incomplete alert interpretation."
+      ],
+      "geometryIssues": [
+        "A current detour map is unavailable."
+      ],
+      "geometry": [],
+      "unservedGeometry": [],
+      "skippedStopIds": [],
+      "stopCoverage": "unknown"
+    },
+    {
       "id": "D21231",
       "title": "Construction",
       "directionIds": [
@@ -254,14 +279,14 @@
       "stopCoverage": "explicit-list"
     }
   ],
-  "fetchedAt": "2026-12-30T23:03:30.775Z",
+  "fetchedAt": "2026-12-31T03:34:31.445Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-30T23:03:30.775Z",
+      "fetchedAt": "2026-12-31T03:34:31.445Z",
       "ok": true
     },
     {
@@ -274,18 +299,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-30T23:03:31.227Z",
+      "fetchedAt": "2026-12-31T03:34:31.448Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-30T23:03:30.813Z",
+      "fetchedAt": "2026-12-31T03:34:31.453Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-30T23:04:01.303Z"
+  "collectedAt": "2026-12-31T03:35:01.804Z"
 }
