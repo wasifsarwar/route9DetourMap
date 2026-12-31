@@ -105,15 +105,15 @@
       "stopCoverage": "explicit-list"
     },
     {
-      "id": "D21325",
-      "title": "Police activity",
+      "id": "D21242",
+      "title": "Philadelphia Mummers Day Parade 2027",
       "directionIds": [
         "1"
       ],
-      "startsAt": "2026-12-31T02:32:19.000Z",
-      "endsAt": "2026-12-31T04:00:00.000Z",
+      "startsAt": "2027-01-01T07:00:00.000Z",
+      "endsAt": "2027-01-02T04:59:00.000Z",
       "schedule": null,
-      "rawText": "Until 11pm on 12/30/26\nNB via Walnut\nL  - W. Rittenhouse square\nR - 19th\nR - Lombard\nR - 22nd\nL  - Walnut\nReg Rte",
+      "rawText": "Until Fri 11:59pm 1/1/27\nNB via Walnut St \nR - 11th St \nL  - Vine St \nR - 16th St \nR - West - 676 to I-76WB \nReg Rt",
       "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
       "timingIssues": [
         "SEPTA did not supply interpretable daily operating hours."
@@ -230,63 +230,39 @@
       "stopCoverage": "unknown"
     },
     {
-      "id": "D21202",
-      "title": "PECO Utility Work",
+      "id": "D21241",
+      "title": "Philadelphia Mummers Day Parade 2027",
       "directionIds": [
-        "1"
+        "0"
       ],
-      "startsAt": "2026-12-28T23:39:05.000Z",
-      "endsAt": "2026-12-31T08:30:00.000Z",
-      "schedule": {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "startTime": "19:00",
-        "endTime": "03:00"
-      },
-      "rawText": "7:00pm to 3:00am until 12/31\nNB via Walnut St\nL-Broad St.\nR-Spruce St.\nR-18th St.\nL-Walnut St.\n  Reg Rte",
+      "startsAt": "2027-01-01T07:00:00.000Z",
+      "endsAt": "2027-01-02T04:59:00.000Z",
+      "schedule": null,
+      "rawText": "Until Fri 11:59pm 1/1/27\nSB via I-76 EB bare left to \nEast -676  \nR - Broad St  Exit continue \non Vine St\nR - 8th St \nL  - Chestnut St \nReg Rt",
       "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [],
+      "timingIssues": [
+        "SEPTA did not supply interpretable daily operating hours."
+      ],
       "sourceIssues": [
         "SEPTA reports an incomplete alert interpretation."
       ],
       "geometryIssues": [
-        "A current detour map is unavailable.",
-        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
+        "A current detour map is unavailable."
       ],
       "geometry": [],
       "unservedGeometry": [],
-      "skippedStopIds": [
-        "131",
-        "14079",
-        "14080",
-        "14081",
-        "14084",
-        "14085",
-        "14086",
-        "14088",
-        "14089",
-        "19542",
-        "20407",
-        "30576"
-      ],
-      "stopCoverage": "explicit-list"
+      "skippedStopIds": [],
+      "stopCoverage": "unknown"
     }
   ],
-  "fetchedAt": "2026-12-31T03:34:31.445Z",
+  "fetchedAt": "2026-12-31T11:30:45.522Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-31T03:34:31.445Z",
+      "fetchedAt": "2026-12-31T11:30:45.522Z",
       "ok": true
     },
     {
@@ -299,18 +275,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-31T03:34:31.448Z",
+      "fetchedAt": "2026-12-31T11:30:45.524Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-31T03:34:31.453Z",
+      "fetchedAt": "2026-12-31T11:30:45.524Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-31T03:35:01.804Z"
+  "collectedAt": "2026-12-31T11:31:16.015Z"
 }
