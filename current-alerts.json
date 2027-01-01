@@ -2,109 +2,6 @@
   "routeId": "9",
   "alerts": [
     {
-      "id": "D21232",
-      "title": "Construction",
-      "directionIds": [
-        "1"
-      ],
-      "startsAt": "2026-12-29T15:04:55.000Z",
-      "endsAt": "2026-12-31T20:00:00.000Z",
-      "schedule": {
-        "days": [
-          2,
-          3,
-          4
-        ],
-        "startTime": "07:00",
-        "endTime": "15:00"
-      },
-      "rawText": "Tues - Thurs 7am - 3pm \nuntil 12/31/26\nNB via Ridge Ave \nR - Roxborough Ave\nL  - Henry Ave \nL  - Leverington Ave \nR - Ridge Ave\nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "One of SEPTA’s daily operating windows could not be interpreted.",
-        "One of SEPTA’s daily operating windows could not be interpreted.",
-        "One of SEPTA’s daily operating windows could not be interpreted.",
-        "One of SEPTA’s daily operating windows could not be interpreted."
-      ],
-      "sourceIssues": [],
-      "geometryIssues": [],
-      "geometry": [
-        [
-          [
-            40.03,
-            -75.2113
-          ],
-          [
-            40.0316,
-            -75.2077
-          ],
-          [
-            40.0339,
-            -75.2083
-          ],
-          [
-            40.0347,
-            -75.2086
-          ],
-          [
-            40.0364,
-            -75.2094
-          ],
-          [
-            40.0375,
-            -75.2102
-          ],
-          [
-            40.0385,
-            -75.2114
-          ],
-          [
-            40.0356,
-            -75.2174
-          ],
-          [
-            40.0346,
-            -75.2164
-          ]
-        ]
-      ],
-      "unservedGeometry": [
-        [
-          [
-            40.03,
-            -75.2113
-          ],
-          [
-            40.0307,
-            -75.212
-          ],
-          [
-            40.0316,
-            -75.213
-          ],
-          [
-            40.0328,
-            -75.2144
-          ],
-          [
-            40.0341,
-            -75.2159
-          ],
-          [
-            40.0346,
-            -75.2164
-          ]
-        ]
-      ],
-      "skippedStopIds": [
-        "12274",
-        "12302",
-        "16020",
-        "16021"
-      ],
-      "stopCoverage": "explicit-list"
-    },
-    {
       "id": "D21242",
       "title": "Philadelphia Mummers Day Parade 2027",
       "directionIds": [
@@ -126,106 +23,6 @@
       ],
       "geometry": [],
       "unservedGeometry": [],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    },
-    {
-      "id": "D21231",
-      "title": "Construction",
-      "directionIds": [
-        "0"
-      ],
-      "startsAt": "2026-12-29T15:01:24.000Z",
-      "endsAt": "2026-12-31T20:00:00.000Z",
-      "schedule": {
-        "days": [
-          2,
-          3,
-          4
-        ],
-        "startTime": "07:00",
-        "endTime": "15:00"
-      },
-      "rawText": "Tues - Thurs 7am - 3pm \nuntil 12/31/26\nSB via Ridge Ave \nL  - Leverington Ave \nR - Henry Ave\nR - Roxborough Ave\nL  - Ridge Ave\nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "One of SEPTA’s daily operating windows could not be interpreted.",
-        "One of SEPTA’s daily operating windows could not be interpreted.",
-        "One of SEPTA’s daily operating windows could not be interpreted.",
-        "One of SEPTA’s daily operating windows could not be interpreted."
-      ],
-      "sourceIssues": [],
-      "geometryIssues": [
-        "The published path endpoint is more than 200 meters from the last named intersection; the route geometry needs review."
-      ],
-      "geometry": [
-        [
-          [
-            40.0356,
-            -75.2174
-          ],
-          [
-            40.0384,
-            -75.2116
-          ],
-          [
-            40.0375,
-            -75.2104
-          ],
-          [
-            40.0376,
-            -75.2103
-          ],
-          [
-            40.0385,
-            -75.2114
-          ],
-          [
-            40.0384,
-            -75.2116
-          ],
-          [
-            40.0378,
-            -75.2108
-          ],
-          [
-            40.0371,
-            -75.21
-          ],
-          [
-            40.036,
-            -75.2093
-          ],
-          [
-            40.0339,
-            -75.2083
-          ],
-          [
-            40.0316,
-            -75.2077
-          ],
-          [
-            40.03,
-            -75.2113
-          ],
-          [
-            40.0346,
-            -75.2164
-          ]
-        ]
-      ],
-      "unservedGeometry": [
-        [
-          [
-            40.0356,
-            -75.2174
-          ],
-          [
-            40.0346,
-            -75.2164
-          ]
-        ]
-      ],
       "skippedStopIds": [],
       "stopCoverage": "unknown"
     },
@@ -255,14 +52,14 @@
       "stopCoverage": "unknown"
     }
   ],
-  "fetchedAt": "2026-12-31T18:57:46.597Z",
+  "fetchedAt": "2027-01-01T00:05:42.921Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2026-12-31T18:57:46.597Z",
+      "fetchedAt": "2027-01-01T00:05:42.924Z",
       "ok": true
     },
     {
@@ -275,18 +72,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2026-12-31T18:57:46.965Z",
+      "fetchedAt": "2027-01-01T00:05:42.934Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2026-12-31T18:57:46.660Z",
+      "fetchedAt": "2027-01-01T00:05:42.921Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2026-12-31T18:58:17.084Z"
+  "collectedAt": "2027-01-01T00:06:13.453Z"
 }
