@@ -1,65 +1,14 @@
 {
   "routeId": "9",
-  "alerts": [
-    {
-      "id": "D21242",
-      "title": "Philadelphia Mummers Day Parade 2027",
-      "directionIds": [
-        "1"
-      ],
-      "startsAt": "2027-01-01T07:00:00.000Z",
-      "endsAt": "2027-01-02T04:59:00.000Z",
-      "schedule": null,
-      "rawText": "Until Fri 11:59pm 1/1/27\nNB via Walnut St \nR - 11th St \nL  - Vine St \nR - 16th St \nR - West - 676 to I-76WB \nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "SEPTA did not supply interpretable daily operating hours."
-      ],
-      "sourceIssues": [
-        "SEPTA reports an incomplete alert interpretation."
-      ],
-      "geometryIssues": [
-        "A current detour map is unavailable."
-      ],
-      "geometry": [],
-      "unservedGeometry": [],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    },
-    {
-      "id": "D21241",
-      "title": "Philadelphia Mummers Day Parade 2027",
-      "directionIds": [
-        "0"
-      ],
-      "startsAt": "2027-01-01T07:00:00.000Z",
-      "endsAt": "2027-01-02T04:59:00.000Z",
-      "schedule": null,
-      "rawText": "Until Fri 11:59pm 1/1/27\nSB via I-76 EB bare left to \nEast -676  \nR - Broad St  Exit continue \non Vine St\nR - 8th St \nL  - Chestnut St \nReg Rt",
-      "sourceUrl": "https://www3.septa.org/api/v2/detours/?route=9",
-      "timingIssues": [
-        "SEPTA did not supply interpretable daily operating hours."
-      ],
-      "sourceIssues": [
-        "SEPTA reports an incomplete alert interpretation."
-      ],
-      "geometryIssues": [
-        "A current detour map is unavailable."
-      ],
-      "geometry": [],
-      "unservedGeometry": [],
-      "skippedStopIds": [],
-      "stopCoverage": "unknown"
-    }
-  ],
-  "fetchedAt": "2027-01-02T02:15:30.671Z",
+  "alerts": [],
+  "fetchedAt": "2027-01-02T09:17:01.486Z",
   "mode": "live",
   "complete": false,
   "sources": [
     {
       "name": "SEPTA detours",
       "url": "https://www3.septa.org/api/v2/detours/?route=9",
-      "fetchedAt": "2027-01-02T02:15:30.671Z",
+      "fetchedAt": "2027-01-02T09:17:01.486Z",
       "ok": true
     },
     {
@@ -72,18 +21,18 @@
     {
       "name": "SEPTA northbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=1",
-      "fetchedAt": "2027-01-02T02:15:30.732Z",
+      "fetchedAt": "2027-01-02T09:17:01.526Z",
       "ok": true
     },
     {
       "name": "SEPTA southbound maps",
       "url": "https://www3.septa.org/api/v2/kml/?route=9&type=bus&direction=0",
-      "fetchedAt": "2027-01-02T02:15:30.738Z",
+      "fetchedAt": "2027-01-02T09:17:01.575Z",
       "ok": true
     }
   ],
   "warnings": [
     "Not all Route 9 alert sources could be checked. Stop status may be incomplete."
   ],
-  "collectedAt": "2027-01-02T02:16:01.081Z"
+  "collectedAt": "2027-01-02T09:17:31.888Z"
 }
